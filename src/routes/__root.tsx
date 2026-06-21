@@ -79,9 +79,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "LuxeTime — Luxury & Smart Watches" },
       { name: "description", content: "LuxeTime curates the world's finest luxury and smart watches. Discover heirloom timepieces, sport chronographs and limited editions." },
       { property: "og:title", content: "LuxeTime — Luxury & Smart Watches" },
-      { property: "og:description", content: "Curated luxury and smart watches from the maisons we love." },
+      { property: "og:description", content: "LuxeTime curates the world's finest luxury and smart watches. Discover heirloom timepieces, sport chronographs and limited editions." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "LuxeTime — Luxury & Smart Watches" },
+      { name: "twitter:description", content: "LuxeTime curates the world's finest luxury and smart watches. Discover heirloom timepieces, sport chronographs and limited editions." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/158e18b1-b1a2-4c3e-a44c-1c3d0d3d57dc/id-preview-6a2b7d47--efb9bddf-dd56-4ac6-9f85-40ba5801625d.lovable.app-1782044633688.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/158e18b1-b1a2-4c3e-a44c-1c3d0d3d57dc/id-preview-6a2b7d47--efb9bddf-dd56-4ac6-9f85-40ba5801625d.lovable.app-1782044633688.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
@@ -106,11 +110,6 @@ function RootShell({ children }: { children: ReactNode }) {
         <HeadContent />
       </head>
       <body>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `try{var t=localStorage.getItem('luxe-theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark');}catch(e){}`,
-          }}
-        />
         {children}
         <Scripts />
       </body>
