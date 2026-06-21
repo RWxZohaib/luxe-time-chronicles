@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { Search, ShoppingBag, User, Menu, X } from "lucide-react";
 import { useState } from "react";
 import { useCart } from "@/lib/cart";
+import { ThemeToggle } from "./ThemeToggle";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -55,6 +56,7 @@ export function Navbar() {
           >
             <Search className="h-[18px] w-[18px]" />
           </button>
+          <ThemeToggle />
           <button className="p-2.5 rounded-full hover:bg-muted transition hidden sm:inline-flex" aria-label="Account">
             <User className="h-[18px] w-[18px]" />
           </button>

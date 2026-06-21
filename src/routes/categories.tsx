@@ -31,7 +31,8 @@ function Categories() {
             return (
               <Link
                 key={c.id}
-                to="/shop"
+                to="/category/$slug"
+                params={{ slug: c.id }}
                 className="group relative aspect-[16/10] overflow-hidden rounded-3xl bg-secondary"
               >
                 <img
