@@ -153,7 +153,7 @@ function ProductPage() {
                 {Object.entries(product.specs).map(([k, v]) => (
                   <div key={k} className="grid grid-cols-2 py-3 text-sm">
                     <dt className="text-muted-foreground">{k}</dt>
-                    <dd>{v}</dd>
+                    <dd>{String(v)}</dd>
                   </div>
                 ))}
               </dl>
